@@ -2,7 +2,7 @@
 
 Implements the ASR API for NeMo Conformer CTC BPE E2E models. For more details about building such models, see the official [NVIDIA NeMo documentation](https://docs.nvidia.com/deeplearning/nemo/user-guide/docs/en/main/asr/intro.html) and [NVIDIA NeMo GitHub](https://github.com/NVIDIA/NeMo).
 
-The API provides two endpoints `/api/healthcheck`, to retrieve the service status, and `/api/transcribe` to request a transcription of an audio file. The only accepted format is WAV 16kHz, 16bit PCM, mono. The maximal accepted audio duration is 300s. Note that transcription of one 300s audio file on cpu will take advantage of all available cores, consume up to 16GB RAM and may take ~180s (on a system with 24 vCPU).
+The API provides two endpoints, `/api/healthCheck` to retrieve the service status, and `/api/transcribe` to request a transcription of an audio file. The only accepted format is WAV 16kHz, 16bit PCM, mono. The maximal accepted audio duration is 300s. Note that transcription of one 300s audio file on cpu will take advantage of all available cores, consume up to 16GB RAM and may take ~180s (on a system with 24 vCPU).
 
 # Prerequisites
 
