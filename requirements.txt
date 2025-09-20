@@ -1,4 +1,4 @@
-arrow
-fastapi[all]
-python-multipart
-petname
+arrow==1.3.0
+# breakage with >= 0.100.0
+fastapi[all]==0.99.1
+petname==2.6
